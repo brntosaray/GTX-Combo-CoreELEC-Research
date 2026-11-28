@@ -7,6 +7,10 @@
 
 > **Status (17 November 2026): DVB-S/S2 reception confirmed on one operator-owned GTX Combo in a SAT-only test configuration. DVB-T/T2 support is NOT claimed. This is not an official CoreELEC release or a universal installer.**
 
+## Related GTX Combo development — 28 November 2026
+
+Credit to Captain and the openATV team for their native GTX Combo openATV port, Linux 5.15.196 integration, DVB/media support and recovery tooling. Their work is documented separately in the [OpenATV field report](https://github.com/brntosaray/GTX-Combo-OpenATV-Research/blob/main/docs/CAPTAIN_OPENATV_R4_2026-11-28.md). Our role in that track was independent testing and feedback. These results do not establish CoreELEC compatibility or terrestrial support in this repository. The CoreELEC SAT-only baseline and its existing evidence limits remain unchanged.
+
 ## Why this repository exists
 
 Publish observed, testable results about the GTMedia **GTX Combo** for upstream DVB/CoreELEC developers. **GT Combo** and **GTX Combo** must not be assumed interchangeable. The evidence is based on operator-supplied console output and observations, not independent laboratory retesting.
