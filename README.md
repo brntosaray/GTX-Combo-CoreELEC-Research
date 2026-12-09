@@ -1,11 +1,20 @@
 # GTMedia GTX Combo — CoreELEC DVB community research
 
-**Community:** [Discussions](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/discussions) · [Welcome topic (ready to publish)](docs/COMMUNITY_WELCOME.md) · [Issues](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/issues)
+Getting **satellite TV (DVB-S/S2)** working on the **GTMedia GTX Combo** (Amlogic S905X3) under **CoreELEC 22 / Linux 5.15.196**.
 
+| | Status |
+| --- | --- |
+| DVB-S/S2 satellite | ✅ Working on one tested unit (TVHeadend channels confirmed) |
+| DVB-T/T2 terrestrial | ❌ Not yet |
+| Cold boot / other units | ❓ Untested |
 
-**Community technical evidence • GTMedia GTX Combo (Amlogic S905X3) • CoreELEC 22 Piers RC1 / Linux 5.15.196**
+**Have a GTX Combo?** The most useful help right now:
 
-> **Status (17 November 2026): DVB-S/S2 reception confirmed on one operator-owned GTX Combo in a SAT-only test configuration. DVB-T/T2 support is NOT claimed. This is not an official CoreELEC release or a universal installer.**
+1. **Test on your unit** and post results in [Discussions](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/discussions) — even "didn't work" helps.
+2. **Pick an issue** labelled [`good first issue`](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/labels/good%20first%20issue) or [`help wanted`](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/labels/help%20wanted).
+3. **Send a PR** — script fixes, docs, DTB/TS analysis. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+> ⚠️ Not an official CoreELEC release or an installer. The scripts in `reference/` change live hardware state — read the [safety notes](#review-only-source-references) first.
 
 ## Related GTX Combo development — 28 November 2026
 
@@ -49,4 +58,10 @@ No vendor firmware, binary kernel drivers, proprietary executable tools, device 
 
 This repository is independent of GTMedia/CoreELEC and strictly separate from the operator's private engineering repository and the [OpenATV research](https://github.com/brntosaray/GTX-Combo-OpenATV-Research).
 
-Contributions welcome: reproducible driver/DTB/TS analysis, sanitized evidence, upstream-compatible source patches. **No project-wide license selected yet**; do not assume rights to redistribute third-party materials.
+Contributions welcome: reproducible driver/DTB/TS analysis, sanitized evidence, upstream-compatible source patches.
+
+## License
+
+- **Scripts and config in `reference/`:** [GPL-2.0-only](LICENSE), matching the Linux kernel / CoreELEC ecosystem.
+- **Documentation (`README.md`, `docs/`):** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Third-party firmware, drivers, device trees and tools referenced here are **not** covered by these licenses and are not distributed.
