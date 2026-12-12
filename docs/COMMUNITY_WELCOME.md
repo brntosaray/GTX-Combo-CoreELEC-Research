@@ -2,6 +2,8 @@
 
 # Welcome to GTX Combo CoreELEC research
 
+> **On hold — 12 December 2026:** active development on this track is paused; the notes below remain available. See the [README](../README.md).
+
 Hello, I'm **EMO**. We are documenting experimentally observed **GTMedia GTX Combo** support on **CoreELEC 22 Piers RC1 / Linux 5.15.196**. This is independent community research, **not** an official supported image or universal installation kit.
 
 ## What worked on one GTX Combo

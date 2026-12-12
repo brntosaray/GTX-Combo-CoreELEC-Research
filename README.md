@@ -2,13 +2,15 @@
 
 Getting **satellite TV (DVB-S/S2)** working on the **GTMedia GTX Combo** (Amlogic S905X3) under **CoreELEC 22 / Linux 5.15.196**.
 
+> ⏸️ **On hold — 12 December 2026.** Active development on this CoreELEC track is paused. The documented results and reference files stay available as-is, and issues or pull requests may still be posted, but responses may be slow. For Enigma2 use the official openATV GTX Combo port by Captain and the openATV team (see the [OpenATV research page](https://github.com/brntosaray/GTX-Combo-OpenATV-Research)); independent work continues on [Android Mars](https://github.com/brntosaray/GTX-Combo-Mars-Research).
+
 | | Status |
 | --- | --- |
 | DVB-S/S2 satellite | ✅ Working on one tested unit (TVHeadend channels confirmed) |
 | DVB-T/T2 terrestrial | ❌ Not yet |
 | Cold boot / other units | ❓ Untested |
 
-**Have a GTX Combo?** The most useful help right now:
+**Have a GTX Combo?** While the track is on hold, these remain the most useful contributions:
 
 1. **Test on your unit** and post results in [Discussions](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/discussions) — even "didn't work" helps.
 2. **Pick an issue** labelled [`good first issue`](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/labels/good%20first%20issue) or [`help wanted`](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/labels/help%20wanted).
